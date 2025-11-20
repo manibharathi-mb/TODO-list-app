@@ -1,0 +1,30 @@
+.custom-scrollbar::-webkit-scrollbar { width: 6px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.05); }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-radius: 10px; }
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 24px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.input-field {
+    width: 100%; padding: 1rem; margin-bottom: 1rem;
+    background: rgba(17, 24, 39, 0.6); border: 1px solid rgba(75, 85, 99, 0.5);
+    border-radius: 12px; color: white; outline: none; transition: all 0.3s ease;
+}
+.input-field:focus { border-color: #60a5fa; box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.2); }
+
+.btn-primary {
+    width: 100%; padding: 1rem; background: linear-gradient(to right, #2563eb, #9333ea);
+    color: white; font-weight: bold; border-radius: 12px; transition: transform 0.2s, opacity 0.2s;
+}
+.btn-primary:hover { opacity: 0.9; transform: translateY(-2px); }
+.link-text { color: #93c5fd; cursor: pointer; font-weight: 600; }
+.link-text:hover { text-decoration: underline; }
+
+.animate-fade-in-up { animation: fadeInUp 0.6s ease-out; }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
